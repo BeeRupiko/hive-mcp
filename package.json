@@ -1,0 +1,29 @@
+{
+  "name": "hive-mcp",
+  "version": "1.0.0",
+  "description": "Hive MCP server for ticket management",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "hive-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "files": [
+    "dist",
+    "hive.mjs",
+    "run.sh"
+  ],
+  "keywords": ["mcp", "model-context-protocol", "hive", "ticket-management", "cli"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
